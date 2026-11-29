@@ -469,33 +469,160 @@ section {
     color: white; 
 }
 
-/* 5. Reviews, newsletter and footer */
-.reviews-section { padding: 3.5rem 0; background: var(--soft); }
-.centered { justify-content: center; text-align: center; }
-.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
-.review-card { padding: 1.5rem; border: 1px solid var(--line); border-radius: 7px; background: white; text-align: center; }
-.stars { color: #e9ad38; letter-spacing: .15em; }
-.review-card p { color: #555; font-size: .84rem; }
-.review-card h3 { margin: .8rem 0 0; font-size: .85rem; }
-.review-card span { color: var(--muted); font-size: .7rem; }
-.newsletter { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding-block: 3.5rem; }
-.newsletter > div > p:last-child { margin-bottom: 0; color: var(--muted); font-size: .85rem; }
-.newsletter-form { display: flex; width: min(460px, 100%); gap: .5rem; }
-.newsletter-form input { min-width: 0; flex: 1; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 4px; outline-color: var(--accent); }
-.button-accent { background: var(--accent); color: white; }
-.button-accent:hover { background: #d93d47; transform: translateY(-2px); }
-.site-footer { background: var(--dark); color: #eee; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 2rem; padding-block: 3rem; }
-.footer-logo { color: white; }
-.footer-grid p { color: #aaa; font-size: .78rem; }
-.footer-grid h2 { margin: 0 0 .8rem; font-size: .82rem; }
-.footer-grid ul { margin: 0; padding: 0; list-style: none; }
-.footer-grid li { margin: .4rem 0; }
-.footer-grid li a { color: #aaa; font-size: .75rem; transition: color .25s ease; }
-.social-links { display: flex; gap: .5rem; }
-.social-links a { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #343434; font-size: .72rem; }
-.social-links a:hover { background: var(--accent); color: white; }
-.copyright { padding: 1rem 4%; border-top: 1px solid #333; color: #999; text-align: center; font-size: .7rem; }
+
+.reviews-section { 
+    padding: 3.5rem 0; 
+    background: var(--soft); 
+}
+
+.centered { 
+    justify-content: center; 
+    text-align: center; 
+}
+
+.review-grid { 
+    display: grid; 
+    grid-template-columns: 
+    repeat(3, 1fr); 
+    gap: 1.2rem; 
+}
+
+.review-card { 
+    padding: 1.5rem; 
+    border: 1px solid var(--line); 
+    border-radius: 7px; 
+    background: white; 
+    text-align: center; 
+}
+
+.stars { 
+    color: #e9ad38; 
+    letter-spacing: .15em; 
+}
+
+.review-card p { 
+    color: #555; 
+    font-size: .84rem; 
+}
+
+.review-card h3 { 
+    margin: .8rem 0 0; 
+    font-size: .85rem; 
+}
+
+.review-card span { 
+    color: var(--muted); 
+    font-size: .7rem; 
+}
+
+.newsletter { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 2rem; 
+    padding-block: 3.5rem; 
+}
+
+.newsletter > div > p:last-child { 
+    margin-bottom: 0; 
+    color: var(--muted); 
+    font-size: .85rem; 
+}
+
+.newsletter-form { 
+    display: flex; 
+    width: min(460px, 100%); 
+    gap: .5rem; 
+}
+
+.newsletter-form input { 
+    min-width: 0; 
+    flex: 1; 
+    padding: .8rem 1rem; 
+    border: 1px solid var(--line); 
+    border-radius: 4px; 
+    outline-color: var(--accent); 
+}
+
+.button-accent { 
+    background: var(--accent); 
+    color: white; 
+}
+
+.button-accent:hover { 
+    background: #d93d47; 
+    transform: translateY(-2px); 
+}
+
+.site-footer { 
+    background: var(--dark); 
+    color: #eee; 
+}
+
+.footer-grid { 
+    display: grid; 
+    grid-template-columns: 1.5fr repeat(4, 1fr); 
+    gap: 2rem; 
+    padding-block: 3rem; 
+}
+
+.footer-logo { 
+    color: white; 
+}
+
+.footer-grid p { 
+    color: #aaa; 
+    font-size: .78rem; 
+}
+
+.footer-grid h2 { 
+    margin: 0 0 .8rem; 
+    font-size: .82rem; 
+}
+
+.footer-grid ul { 
+    margin: 0; 
+    padding: 0; 
+    list-style: none; 
+}
+
+.footer-grid li { 
+    margin: .4rem 0; 
+}
+
+.footer-grid li a { 
+    color: #aaa; 
+    font-size: .75rem; 
+    transition: color .25s ease; 
+}
+
+.social-links { 
+    display: flex; 
+    gap: .5rem; 
+}
+
+.social-links a { 
+    display: grid; 
+    place-items: center; 
+    width: 28px; 
+    height: 28px; 
+    border-radius: 50%; 
+    background: #343434; 
+    font-size: .72rem; 
+}
+
+.social-links a:hover { 
+    background: var(--accent); 
+    color: white; 
+}
+
+.copyright { 
+    padding: 1rem 4%; 
+    border-top: 1px solid #333; 
+    color: #999; 
+    text-align: center; 
+    font-size: .7rem; 
+}
 
 @keyframes hero-enter {
   from { opacity: 0; transform: translateY(12px); }
